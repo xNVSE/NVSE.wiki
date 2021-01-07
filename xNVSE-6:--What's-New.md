@@ -1,6 +1,6 @@
-So it's been a while since the first xNVSE release, and while the first release introduced some performance improvements over the old NVSE, it mainly did so only because of an updated toolset (VS2008 to 2019) and more aggressive compiler optimizations enabled. With version 5.1.6, changes to the codebase were minor, most only to fix severe bugs. xNVSE 6  is the first release where the codebase has been changed *significantly*. We (korri123 and jazzisparis) spent a considerable amount of time optimizing the slowest parts of the codebase, from arrays to NVSE expressions, which can lead to significant performance gains in script heavy mods that utilize NVSE. There have also been new quality of life features added and crashes fixed among other things.
+Happy new year! So it's been a while since the first xNVSE release, and while the first release introduced some performance improvements over the old NVSE, it mainly did so only because of an updated toolset (VS2008 to 2019) and more aggressive compiler optimizations enabled. With the previous version 5.1.6, changes to the codebase were minor, most only to fix severe bugs. xNVSE 6  is the first release where the codebase of NVSE has been changed *significantly*. We (korri123 and jazzisparis) spent a considerable amount of time optimizing the slowest parts of the codebase, from arrays to NVSE expressions, which can lead to significant performance gains in script heavy mods that utilize NVSE. There have also been new quality of life features added and crashes fixed among other things.
 
-Changelog:
+**Changelog**
 - NVSE expression evaluator heavily optimized for performance (`let`, `eval`, `foreach`, `call` etc. no longer considered slow)
 - NVSE arrays heavily optimized for performance
 - NVSE cosave saving and loading heavily optimized for performance
@@ -11,7 +11,7 @@ Changelog:
   - Examples: 
     - `Func0 && Func1` - Func1 won't be called or evaluated if Func0 returns false
     - `Func0 || Func1` - Func1 won't be called or evaluated if Func0 returns true
-- Improved error logging and reporting on NVSE script errors (script line printing)
+- [Improved error logging and reporting on NVSE script errors (script line printing)](https://i.imgur.com/txHMXQ2.png)
 - Ease restrictions on console (NVSE commands `call` and `print` can now be used in console for example)
 - Improved error reporting when NVSE plugins fail to load
 - NVSE Plugin API expanded (added messages DeferredInit for callbacks when all objects are initialized, MainGameLoop for main loop callback)
