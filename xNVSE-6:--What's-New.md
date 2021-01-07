@@ -9,8 +9,8 @@ Changelog:
   - Mod authors should however continue using `Sv_Destruct` and `Ar_Null` to prevent save bloating for people using older versions of NVSE
 - Short circuit evaluation of conditional expressions in `eval`
   - Examples: 
-    - `Func0 && Func1` - Func1 won't be called or evaluated of Func0 returns false
-    - `Func0 || Func1` - Func1 won't be called or evaluated of Func0 returns true
+    - `Func0 && Func1` - Func1 won't be called or evaluated if Func0 returns false
+    - `Func0 || Func1` - Func1 won't be called or evaluated if Func0 returns true
 - Improved error logging and reporting on NVSE script errors (script line printing)
 - Ease restrictions on console (NVSE commands `call` and `print` can now be used in console for example)
 - Improved error reporting when NVSE plugins fail to load
