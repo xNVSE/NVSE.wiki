@@ -5,7 +5,7 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - NVSE arrays heavily optimized for performance
 - NVSE cosave saving and loading heavily optimized for performance
 - Optimizations in UI functions and string formatting functions
-- Automatic cleanup of string variables and array variables (no more string and array var savebloating)
+- Automatic cleanup of string variables and array variables (no more string and array var save bloating)
   - Mod authors should however continue using `Sv_Destruct` and `Ar_Null` to prevent save bloating for people using older versions of NVSE
 - Short circuit evaluation of conditional expressions in `eval`
   - Examples: 
@@ -17,3 +17,5 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - NVSE Plugin API expanded (added messages DeferredInit for callbacks when all objects are initialized, MainGameLoop for main loop callback)
 - Minor bug fixes in various parts of NVSE, including tiny memory leaks and crashing code sections
 - Codebase refactoring and cleanup
+
+## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
