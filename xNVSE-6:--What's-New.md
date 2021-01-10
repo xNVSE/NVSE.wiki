@@ -18,4 +18,9 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - Minor bug fixes in various parts of NVSE, including tiny memory leaks and crashing code sections
 - Codebase refactoring and cleanup
 
+*6.0.1*
+- Fixed some bugs and refined some console messages in regards to scripting
+- Fixed a crash that could happen when loading interiors (handled by NVAC)
+- Updated loaded version for Vortex
+
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
