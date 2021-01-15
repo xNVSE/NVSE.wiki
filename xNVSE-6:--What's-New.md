@@ -23,4 +23,8 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - Fixed a crash that could happen when loading interiors (handled by NVAC)
 - Updated loaded version for Vortex
 
+*6.0.1*
+- Fix crash that could happen
+- Fix array bug
+
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
