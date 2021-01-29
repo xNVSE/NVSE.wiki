@@ -35,6 +35,7 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 
 *6.0.4*
 - Fix minor array bug
+- Fix crash / NVAC alert that could happen in events
 - Improve error reporting
 
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
