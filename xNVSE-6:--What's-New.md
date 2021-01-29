@@ -31,6 +31,10 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - Fix string bloat issue that haunted some mods
 - Fix cosave not saving mod index for strings
 - Fix GetInGrid for some mods
-- Fix some string formatting issues  
+- Fix some string formatting issues
+
+*6.0.4*
+- Fix minor array bug
+- Improve error reporting
 
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
