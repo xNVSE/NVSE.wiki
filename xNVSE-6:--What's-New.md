@@ -38,4 +38,9 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - Fix crash / NVAC alert that could happen in events
 - Improve error reporting
 
+*6.0.5*
+- Bug fixes related to strings and `set ... to`
+- Fixes for NVSE that used to be in JIP LN now transferred to NVSE
+- Add ParamType_ScriptVariable for plugins
+
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
