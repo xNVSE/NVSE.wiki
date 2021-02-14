@@ -43,4 +43,7 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - Fixes for NVSE that used to be in JIP LN now transferred to NVSE
 - Add ParamType_ScriptVariable for plugins
 
+*6.0.6*
+- Fixes some bugs that got introduced in 6.0.5
+
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
