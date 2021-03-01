@@ -46,4 +46,10 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 *6.0.6*
 - Fixes some bugs that got introduced in 6.0.5
 
+*6.0.7*
+- Fix ToString ($) not working on too long strings after JIP removed own hook
+- ExtractArgs replaced with ExtractArgsEx for all functions
+- Fix GetAltPerkRank function
+- Fix V3Normalize function
+
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
