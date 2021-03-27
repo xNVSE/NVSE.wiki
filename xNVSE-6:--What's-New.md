@@ -52,4 +52,11 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
 - Fix GetAltPerkRank function
 - Fix V3Normalize function
 
+*6.0.8*
+- Add new commands (old UI functions are bugged)
+  - GetUIFloatAlt
+  - SetUIFloatAlt
+  - SetUIStringAlt
+- Fix bug related to UDF parameters and Hot Reload NVSE
+
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
