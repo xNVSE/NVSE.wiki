@@ -59,4 +59,7 @@ Happy new year! So it's been a while since the first xNVSE release, and while th
   - SetUIStringAlt
 - Fix bug related to UDF parameters and Hot Reload NVSE
 
+*6.0.9*
+- Fix GoTo and Label, which got broken in 6.0.7 and subsequently broke some mods.
+
 ## [Download xNVSE 6](https://github.com/xNVSE/NVSE/releases)
