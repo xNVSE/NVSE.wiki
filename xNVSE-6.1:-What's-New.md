@@ -1,0 +1,130 @@
+xNVSE 6.1 is out and it brings a lot to the table for the people who script for Fallout New Vegas. The goal for this release was to improve the experience of the scripting system by adding in quality-of-life features, new functions and more. There have also been multiple bug fixes. 
+
+## Inline expressions
+NVSE has it's own compiler different from the GECK's that's usually only activated in commands that support [NVSE expressions](https://geckwiki.com/index.php?title=Category:NVSE-Aware_Functions). The NVSE compiler is a lot more flexible than the limited GECK compiler: it supports more operators, arrays and string variables natively. With xNVSE 6.1 it's also got a feature boost but we'll get to that later. A major pain point for scripters was that when passing arguments to functions you were required to first place the expression inside a variable before being able to pass it as an argument.
+
+```lisp
+; compiles pre-xNVSE 6.1
+let fTemp := Player.GetActorValue Health + 50
+Player.SetActorValue Health fTemp
+
+; doesn't compile pre-xNVSE 6.1
+Player.SetActorValue Health (Player.GetActorValue Health + 50)
+```
+
+This has now been remedied by **inline expressions**, which allow you to emplace NVSE expressions inside **parenthesis** when passing arguments to functions. This also means you get all the benefits of the NVSE compiler while programming inside inline expressions, including array support and using string concatenation operator for example.
+
+```swift
+Player.SetName (arStringsFirstNames[iCurIdx] + " " + arStringsLastNames[iCurIdx])
+```
+
+Inline expressions have no performance cost and can in some cases even increase performance of your script.
+
+## Lambdas
+Also known as **anonymous user defined functions**, lambdas are nameless [user defined functions](https://geckwiki.com/index.php?title=User_Defined_Function) which are placed inline within a parent script. Lambdas are a part of the NVSE expression compiler and runtime.
+
+```lisp
+; A lambda placed in a variable
+ref rCallback
+int iCount
+let rCallback := (begin function {}
+   let iVar += 1
+   print "I have been called " + $iCount + " times."
+end)
+
+SetMainGameLoopCallback rCallback 1 1
+```
+
+```lisp
+; A lambda placed in an inline expression
+SetMainGameLoopCallback (begin function {}
+   print "I have been called from an inline expression"
+end) 1 1
+```
+
+Lambdas can be passed to any function that accepts a script as argument. They can access and modify all variables defined in the parent script. 
+
+If your lambda is only a single line long, and you optionally wish for the lambda to [return](https://geckwiki.com/index.php?title=SetFunctionValue) the result of that line, this syntax can be used:
+
+```lisp
+; UDF that takes a single parameter, and increments variable iCount by it
+let rCallback := {iSomeParam} => iCount += iSomeParam
+Call rCallback 10 ; increment iCount by 10
+Call rCallback 5  ; increment iCount by 5
+```
+
+```lisp
+SetOnHitEventHandler ({} => this.Say Hit) 1 ; makes every actor scream when hit
+```
+
+```lisp
+CallWhile ({} => print "iCount is " + $iCount) ({} => (iCount += 1) < 1000) ; Prints the value of iCount each frame until iCount reaches 1000
+```
+
+<sub>Note: you will need to update [Hot Reload](https://www.nexusmods.com/newvegas/mods/70962) to the latest version so that lambdas can be hot reloaded. On hot reload, any lambdas within the reloaded script will get invalidated so you need to reregister any event handlers which utilize lambdas, best way is by adding `GetGameHotReloaded` ([docs](https://geckwiki.com/index.php?title=GetGameHotReloaded)) after your `GetGameLoaded` if-statement that registers your event handlers. </sub>
+
+## Chained dot syntax
+Before xNVSE 6.1, a dot could only be used on a local ref variable or a reference form. Now, inside NVSE expressions, you can use dot syntax on the result of functions, on ref variables from external quests or references and array elements.
+
+```lisp
+eval MyQuestScript.rMyRefVar.FakeScriptEvent "OnClose" Player
+```
+```lisp
+eval GetSelf.SetActorValue 1000 ; GetSelf is a function that returns a reference - now valid!
+```
+```lisp
+let sName := GetName (aListOfRefs[100].GetBaseObject) ; array element must contain ref
+```
+
+## Inline variable declarations
+NVSE expressions can now declare variables, without you needing to explicitly declare them on top.
+
+**Before:**
+```basic
+int iCount
+let iCount := 10
+```
+**After:**
+```basic
+let int iCount := 10
+```
+
+More Examples:
+
+```lisp
+foreach array_var aIter <- aArr
+  ; do stuff with aIter
+loop
+```
+```lisp
+if eval ref rRef := GetCrosshairRef && IsReference rRef
+  ; do something with rRef
+endif
+```
+
+## New functions
+
+* CallAfterSeconds *seconds:float* *udf:script* - calls UDF after argument amount of seconds have elapsed in-game
+* CallForSeconds *seconds:float* *udf:script* - calls UDF each frame until argument amount of seconds have elapsed in-game
+* CallWhile *udf:script* *condition:script* - calls UDF each frame while condition script returns true
+
+```lisp
+CallAfterSeconds 5.5 ({} => print "5.5 seconds later...") ; calls UDF after 5.5 seconds
+CallForSeconds 10 ({} => print "la la la") ; calls UDF each frame for 10 seconds
+CallWhile ({} => ivar += 1) ({} => ivar < 1000) ; calls left UDF each frame until value of ivar reaches 1000
+```
+
+## Other
+* Fix console print applying formatting on escaped % character
+* Fix ar_erase on numeric maps
+* New operators in NVSE expressions: |=, &=, %= (thanks Demorome)
+* Fix multithreading issues by making static buffers thread_local
+* Add short hand macro for `let`:
+  * `iCount = 10` -> `let iCount := 10`
+  * `iCount += 10` -> `let iCount += 10`
+  * etc.
+* You can now define multiline expressions and strings using parenthesis
+
+Hopefully these new features will be of good use. Any bug reports can be issued in the [issues section](https://github.com/xNVSE/NVSE/issues) or on the [xNVSE Discord](https://discord.gg/EebN93s) server. 
+
+-- Kormákur (korri123), xNVSE developer
