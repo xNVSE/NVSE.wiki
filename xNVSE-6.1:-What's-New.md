@@ -1,3 +1,5 @@
+# [Download xNVSE 6.1](https://github.com/xNVSE/NVSE/releases)
+
 xNVSE 6.1 is out and it brings a lot to the table for the people who script for Fallout New Vegas. The goal for this release was to improve the experience of the scripting system by adding in quality-of-life features, new functions and more. There have also been multiple bug fixes. 
 
 ## Inline expressions
