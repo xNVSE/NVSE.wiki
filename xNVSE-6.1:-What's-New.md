@@ -109,6 +109,7 @@ endif
 * CallAfterSeconds *seconds:float* *udf:script* - calls UDF after argument amount of seconds have elapsed in-game
 * CallForSeconds *seconds:float* *udf:script* - calls UDF each frame until argument amount of seconds have elapsed in-game
 * CallWhile *udf:script* *condition:script* - calls UDF each frame while condition script returns true
+* Ar_DumpF *array:array_var* *file path:string* - Dumps the contents of an array to the specified file.
 
 ```lisp
 CallAfterSeconds 5.5 ({} => print "5.5 seconds later...") ; calls UDF after 5.5 seconds
