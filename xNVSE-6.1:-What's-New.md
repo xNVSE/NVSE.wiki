@@ -131,3 +131,7 @@ CallWhile ({} => ivar += 1) ({} => ivar < 1000) ; calls left UDF each frame unti
 Hopefully these new features will be of good use. Any bug reports can be issued in the [issues section](https://github.com/xNVSE/NVSE/issues) or on the [xNVSE Discord](https://discord.gg/EebN93s) server. 
 
 -- [Kormákur (korri123)](https://github.com/korri123), xNVSE lead developer
+
+## 6.1.1 Changelog
+* Fix string concatenation bug (broke sprint animations)
+* Fix comments making line numbers in compiler errors inaccurate in GECK
