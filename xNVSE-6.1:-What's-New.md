@@ -132,6 +132,10 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 
 -- [Kormákur (korri123)](https://github.com/korri123), xNVSE lead developer
 
-## 6.1.1 Changelog
+### 6.1.1 Changelog
 * Fix string concatenation bug (broke sprint animations)
 * Fix comments making line numbers in compiler errors inaccurate in GECK
+
+### 6.1.2 Changelog
+* Fix vanilla commands failing if the `ParamInfo*` was `nullptr`
+* Increase maximum args for plugins calling UDF scripts from 5 to 10
