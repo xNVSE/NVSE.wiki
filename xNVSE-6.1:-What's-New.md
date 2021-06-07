@@ -30,7 +30,7 @@ Also known as **anonymous user defined functions**, lambdas are nameless [user d
 ref rCallback
 int iCount
 let rCallback := (begin function {}
-   let iVar += 1
+   let iCount += 1
    print "I have been called " + $iCount + " times."
 end)
 
