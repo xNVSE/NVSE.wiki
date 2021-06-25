@@ -139,3 +139,9 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 ### 6.1.2 Changelog
 * Fix vanilla commands failing if the `ParamInfo*` was `nullptr`
 * Increase maximum args for plugins calling UDF scripts from 5 to 10
+
+### 6.1.3 Changelog
+* Add Expression Evaluator to Plugin API
+* Fix shorthand assignment bugs
+* Fix minor lambda issues
+* Scripting: allow = to be used in place of := in more contexts for consistency with shorthand assignment macro
