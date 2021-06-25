@@ -144,4 +144,5 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 * Add Expression Evaluator to Plugin API
 * Fix shorthand assignment bugs
 * Fix minor lambda issues
+* Revert script crashing functionality change as it broke old broken (yet still used for some reason) mods
 * Scripting: allow = to be used in place of := in more contexts for consistency with shorthand assignment macro
