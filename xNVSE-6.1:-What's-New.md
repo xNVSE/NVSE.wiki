@@ -146,3 +146,6 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 * Fix minor lambda issues
 * Revert script crashing functionality change as it broke old broken (yet still used for some reason) mods
 * Scripting: allow = to be used in place of := in more contexts for consistency with shorthand assignment macro
+
+### 6.1.4 Changelog
+* Fix save bloat issue (NVSE string and array types not getting cleaned up for UDF parameters) introduced in last version
