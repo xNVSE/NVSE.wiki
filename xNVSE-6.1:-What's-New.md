@@ -149,3 +149,8 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 
 ### 6.1.4 Changelog
 * Fix save bloat issue (NVSE string and array types not getting cleaned up for UDF parameters) introduced in last version
+
+### 6.1.5 Changelog
+* Add support for lambda scripts to capture variables from parent script if the lifetime of the parent script is shorter than the lambda (UDFs and effect scripts) in select functions (CallFor, CallAfter and CallWhile).
+* EDITOR: Fix variable assignment macro syntax being bugged when prefixed with a variable type (int iVar = 10 would not work for example before)
+* Additions to PluginAPI: IsScriptLambda, LambdaSaveVariableList and LambdaUnsaveVariableList (latter two are used to capture variables)
