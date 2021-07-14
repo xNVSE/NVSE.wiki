@@ -154,3 +154,18 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 * Add support for lambda scripts to capture variables from parent script if the lifetime of the parent script is shorter than the lambda (UDFs and effect scripts) in select functions (CallFor, CallAfter and CallWhile).
 * EDITOR: Fix variable assignment macro syntax being bugged when prefixed with a variable type (int iVar = 10 would not work for example before)
 * Additions to PluginAPI: IsScriptLambda, LambdaSaveVariableList and LambdaUnsaveVariableList (latter two are used to capture variables)
+
+### 6.1.6 Changelog
+* New scripting functions/commands
+  * Ar_Filter
+  * Ar_FindWhere
+  * Ar_MapTo
+  * DecompileScript
+  * HasScriptCommand
+  * GetCommandOpcode
+* Introduce script decompiler for scripts which sources are lost
+* Add to PluginAPI
+  * HasScriptCommand
+  * DecompileScript
+* Fix lambda issue with error messages
+* Fix assignment shorthand syntax for math inside array brackets
