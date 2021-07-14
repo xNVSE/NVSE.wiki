@@ -157,12 +157,12 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 
 ### 6.1.6 Changelog
 * New scripting functions/commands
-  * Ar_Filter
-  * Ar_FindWhere
-  * Ar_MapTo
-  * DecompileScript
-  * HasScriptCommand
-  * GetCommandOpcode
+  * [Ar_Filter](https://geckwiki.com/index.php?title=Ar_Filter)
+  * [Ar_FindWhere](https://geckwiki.com/index.php?title=Ar_FindWhere)
+  * [Ar_MapTo](https://geckwiki.com/index.php?title=Ar_MapTo)
+  * [DecompileScript](https://geckwiki.com/index.php?title=DecompileScript)
+  * [HasScriptCommand](https://geckwiki.com/index.php?title=HasScriptCommand)
+  * [GetCommandOpcode](https://geckwiki.com/index.php?title=GetCommandOpcode)
 * Introduce script decompiler for scripts which sources are lost
 * Add to PluginAPI
   * HasScriptCommand
