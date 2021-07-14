@@ -163,7 +163,9 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
   * [DecompileScript](https://geckwiki.com/index.php?title=DecompileScript)
   * [HasScriptCommand](https://geckwiki.com/index.php?title=HasScriptCommand)
   * [GetCommandOpcode](https://geckwiki.com/index.php?title=GetCommandOpcode)
-* Introduce script decompiler for scripts which sources are lost
+* Introduce script decompiler for mod scripts which sources are lost
+  * Decompiler can be used to verify that scripts compiled correctly as GECK can sometimes mess up the compilation
+  * It can also be used to find out which script lines caused errors in mods.
 * Add to PluginAPI
   * HasScriptCommand
   * DecompileScript
