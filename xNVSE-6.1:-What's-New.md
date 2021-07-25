@@ -171,3 +171,17 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
   * DecompileScript
 * Fix lambda issue with error messages
 * Fix assignment shorthand syntax for math inside array brackets
+
+### 6.1.7 Changelog
+* Bug fixes
+  * Fix lambda crash
+  * Fix some decompiler issues
+  * Fix Vanilla UI+ / Stewie's Tweaks bug with bContainerDefaultToRightSide
+  * Fix hot reload lambda issue
+* Add commands ar_Generate, ar_Init (thanks Demorome)
+* Optimize string var assignments from let expressions to be much faster in scripts
+* Capture lambda variables inside SetEventHandler in temporary scripts (UDFs and effect scripts)
+* Add inline expression support in console, allow string_var and array_var in console (ported from Improved Console plugin)
+* Only issue script error warnings in top corner if GECK is installed (for mod authors) or `[Release] bWarnScriptErrors` INI option is set to 1
+* Print decompiled lines for vanilla game script errors if `bWarnScriptErrors` is 1
+* Prevent Dispel from spamming script error log when it returns false to stop script
