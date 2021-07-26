@@ -185,3 +185,4 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 * Only issue script error warnings in top corner if GECK is installed (for mod authors) or `[Release] bWarnScriptErrors` INI option is set to 1
 * Print decompiled lines for vanilla game script errors if `bWarnScriptErrors` is 1
 * Prevent Dispel from spamming script error log when it returns false to stop script
+* Add multiline comment support in scripts (/* this is a comment */)
