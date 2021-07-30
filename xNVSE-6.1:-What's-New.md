@@ -186,3 +186,14 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 * Print decompiled lines for vanilla game script errors if `bWarnScriptErrors` is 1
 * Prevent Dispel from spamming script error log when it returns false to stop script
 * Add multiline comment support in scripts (/* this is a comment */)
+
+### 6.1.8
+* Remove hardcoded 4 MB co-save limit
+  * Introduce warning if mods are deemed to be leaking, display which mods and instructions on how to clean the co-save.
+* bWarnScriptErrors
+  * Fix decompiled line being wrong
+  * Only enable by default if GECK was opened in the past 2 days
+* GECK Editor
+  * Fix variable assign macro being case sensitive to variable types
+* Ar_Filter, Ar_MapTo, Ar_Generate, Ar_FindWhere
+  * Allow no SetFunctionValue if return value is 0
