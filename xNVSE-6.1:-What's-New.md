@@ -187,7 +187,7 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 * Prevent Dispel from spamming script error log when it returns false to stop script
 * Add multiline comment support in scripts (/* this is a comment */)
 
-### 6.1.8
+### 6.1.8 Changelog
 * Remove hardcoded 4 MB co-save limit
   * Introduce warning if mods are deemed to be leaking, display which mods and instructions on how to clean the co-save.
 * bWarnScriptErrors
