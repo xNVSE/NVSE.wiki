@@ -197,3 +197,7 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
   * Fix variable assign macro being case sensitive to variable types
 * Ar_Filter, Ar_MapTo, Ar_Generate, Ar_FindWhere
   * Allow no SetFunctionValue if return value is 0
+
+### 6.1.9 Changelog
+* Fix co-save issues with 6.1.8
+* Show vanilla script errors only for mods you have edited scripts for in the past.
