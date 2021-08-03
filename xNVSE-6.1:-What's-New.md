@@ -201,3 +201,6 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 ### 6.1.9 Changelog
 * Fix co-save issues with 6.1.8
 * Show vanilla script errors only for mods you have edited scripts for in the past.
+
+### 6.2.0 Changelog
+* Fix public ref maps not getting loaded from cosave.
