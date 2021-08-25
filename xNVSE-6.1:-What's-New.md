@@ -204,3 +204,14 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 
 ### 6.2.0 Changelog
 * Fix public ref maps not getting loaded from cosave.
+
+### 6.2.1 Changelog
+- General bug fixes
+- Fix lambda issues
+- Add support for loops, lambdas and macros in console
+- Add ar_Any, ar_All, ar_DeepEquals, GetWeaponRegenRate, SetWeaponRegenRate script functions
+- Add support for int a, b, c variable declaration syntax
+- Fix if blocks being validated inside multiline comments
+- Allow == to compare arrays without just comparing IDs
+- PluginAPI: add GetContainerType
+- Ar_Generate improvements
