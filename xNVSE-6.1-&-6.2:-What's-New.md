@@ -219,3 +219,4 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 ### 6.2.2
 - Fix another subtle lambda issue - thanks Eddoursul for bug report
 - Fix possible crash while loading save
+- Fix crash if GetWeaponType is called on non-weapon
