@@ -215,3 +215,7 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 - Allow == to compare arrays without just comparing IDs
 - PluginAPI: add GetContainerType
 - Ar_Generate improvements
+
+### 6.2.2
+- Fix another subtle lambda issue - thanks Eddoursul for bug report
+- Fix possible crash while loading save
