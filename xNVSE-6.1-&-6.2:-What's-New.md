@@ -216,14 +216,15 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 - PluginAPI: add GetContainerType
 - Ar_Generate improvements
 
-### 6.2.2
+### 6.2.2 Changelog
 - Fix another subtle lambda issue - thanks Eddoursul for bug report
 - Fix possible crash while loading save
 - Fix crash if GetWeaponType is called on non-weapon
 
-## 6.2.3
+### 6.2.3 Changelog
 - Bug fixes
   - Fix lambda scripts in console scripts / jip_script_runner esp-less script bugs
   - Fix CallAfterSeconds not being cleared on game load
 - Add commands Ar_Unique, CallFunctionCond (thanks Demorome!)
 - Fix PluginAPI CallFunctionScripts not returning array function values
+- Add PluginAPI::ArrayAPI::ArrayHasKey to Plugin API
