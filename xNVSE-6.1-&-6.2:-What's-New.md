@@ -228,3 +228,18 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 - Add commands Ar_Unique, CallFunctionCond (thanks Demorome!)
 - Fix PluginAPI CallFunctionScripts not returning array function values
 - Add PluginAPI::ArrayAPI::ArrayHasKey to Plugin API
+
+### 6.2.4 Changelog
+- New script command: [CallWhen](https://geckwiki.com/index.php?title=CallWhen)
+- Fix Sv_Destruct causing crashes for captured lambda variable lists
+- Fix ar_Unique not working
+- Allow lambdas to continue gracefully even if parent variable list can't be resolved
+- Address possible performance issue in handle event, where Structured Event Handling was being used more than necessary
+- Fix inline expressions not being implicitly assigned a "this" reference
+- Fix animation group param type not accepting strings in inline expressions in-game
+- Fix nested call to CallWhen (CallWhen scripts calling CallWhen) causing a game crash
+- GECK: Fix issue in variable assign macro where using a tab instead of a space would make it fail to detect the macro
+- GECK: Fix compilation of lambdas inside Result Scripts (before they would not get properly cleaned up inside GECK and you would end up with new Script forms inside the master each compilation)
+- GECK: Fix return value of UDFs being automatically assigned as number, instead of being ambiguous which would cause incorrect compile time errors
+- GECK: Fix "expected end of line" error in some cases where inline expressions were used within NVSE expressions
+- GECK: Fix nested one line lambdas not compiling correctly (i.e. `{} => call ({} => print "I'm nested")`)
