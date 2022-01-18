@@ -247,7 +247,7 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 ### 6.2.5 Changelog
 - Fix lambda bug which resulted in console errors and possibly memory leaks and crash
 - Fix inline expression and variable definition bugs
-- Fix GetPlayerCurrentAmmo, GetAmmoCasing, GetPlayerCurrentAmmo, GetDebugSelection, GetWeaponItemMod, GetWeaponCritEffect, GetHotkeyItem and more return types
+- Fix GetPlayerCurrentAmmo, GetAmmoCasing, GetDebugSelection, GetWeaponItemMod, GetWeaponCritEffect, GetHotkeyItem not having return types for NVSE expression compilation
 - Make ForEach loops work with Form lists
 - Fix `GetPackageCount` printing 0, better `GetNthPackage` prints
 - Fix memory leak in Algohol functions
