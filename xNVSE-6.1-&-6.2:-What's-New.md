@@ -243,3 +243,20 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 - GECK: Fix return value of UDFs being automatically assigned as number, instead of being ambiguous which would cause incorrect compile time errors
 - GECK: Fix "expected end of line" error in some cases where inline expressions were used within NVSE expressions
 - GECK: Fix nested one line lambdas not compiling correctly (i.e. `{} => call ({} => print "I'm nested")`)
+
+### 6.2.5 Changelog
+- Fix lambda bug which resulted in console errors and possibly memory leaks and crash
+- Fix inline expression and variable definition bugs
+- Fix GetPlayerCurrentAmmo, GetAmmoCasing, GetPlayerCurrentAmmo, GetDebugSelection, GetWeaponItemMod, GetWeaponCritEffect, GetHotkeyItem and more return types
+- Make ForEach loops work with Form lists
+- Fix `GetPackageCount` printing 0, better `GetNthPackage` prints
+- Fix memory leak in Algohol functions
+- Added command ModUIFloat
+- Add missing FOSE functions GetNthQuestObjective, GetQuestObjectiveCount, GetCurrentObjective, PrintActiveTile, SetCurrentQuest
+- Fix short circuit bug
+- Fix GetRefs 201 not retrieving NV-unique items
+- Disable error logging on RemoveMe when it returns from scripts
+- Fix CallAfterSeconds when SGTM is not 1.0
+- Add "check for dupes" option to "listAdd.." funcs
+- GECK: Fix line numbers when compiling lambda scripts and multiline comments
+- GECK: Fix assignment shorthand quirks and crashes regarding string maps
