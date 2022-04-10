@@ -260,3 +260,31 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 - Add "check for dupes" option to "listAdd.." funcs
 - GECK: Fix line numbers when compiling lambda scripts and multiline comments
 - GECK: Fix assignment shorthand quirks and crashes regarding string maps
+
+### 6.2.6 Changelog
+- Bug fixes
+  - Fix invalid memory happening in Ar_InsertRange
+  - Fix dodgy code causing crashes with InventoryRefs
+  - Fix refs not working correctly in `&&` NVSE expressions
+  - Fix PreLoadGameHook to run reliably and load cosave vars correctly
+  - Fix issue with string function results in expression evaluator
+- Update project to Visual Studio 2022
+- Add new script event framework for plugins
+- Add commands
+  - SetEditorID
+  - sv_Trim
+- Enhance commands
+  - TempCloneForm
+    - Add option to set mod index of cloned form to caller script
+  - CallAfterSeconds, CallForSeconds, CallWhile, CallWhen
+    - Add option to pass parameters by value
+    - Add bRunInMenuMode argument
+- PluginAPI
+  - Add NVSEEventInterface
+    - Allow plugins to create custom events and dispatch them in an easy way
+    - Allow plugins to register event handlers
+    - Robust filtering mechanism for param types and calling reference
+  - Export ScriptTokenCanConvertTo
+  - Add ExtractArgsV to plugin expression evaluator for easier variadic arg extraction of args
+  - Add NVSEScriptInterface::CompileScript
+  - Add NVSEScriptInterface::CompileExpression
