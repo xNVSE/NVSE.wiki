@@ -268,6 +268,7 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
   - Fix refs not working correctly in `&&` NVSE expressions
   - Fix PreLoadGameHook to run reliably and load cosave vars correctly
   - Fix issue with string function results in expression evaluator
+   - Fix string and array vars leaking when copied to a lambda
 - Update project to Visual Studio 2022
 - Add new script event framework for plugins
 - Add commands
@@ -288,3 +289,4 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
   - Add ExtractArgsV to plugin expression evaluator for easier variadic arg extraction of args
   - Add NVSEScriptInterface::CompileScript
   - Add NVSEScriptInterface::CompileExpression
+  - Query all plugins first before loading them
