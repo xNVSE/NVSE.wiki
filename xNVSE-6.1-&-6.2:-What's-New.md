@@ -290,3 +290,9 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
   - Add NVSEScriptInterface::CompileScript
   - Add NVSEScriptInterface::CompileExpression
   - Query all plugins first before loading them
+
+### 6.2.7 Changelog
+- Bug fixes
+  - Fix issue with ar_Erase
+  - Fix issues with event handling system
+  - Fix possible crashes in JIP script runner scripts and lambdas
