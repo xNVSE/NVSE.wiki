@@ -301,7 +301,7 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
 ### 6.2.8 Changelog
 
 - Add commands 
-  - DispatchEventAlt, SetEventHandlerAlt, GetSelfAlt, DumpEventHandlers, GetEventHandlers, CallWhilePerSeconds, GetSoldItemInvRef.
+  - DispatchEventAlt, SetEventHandlerAlt, GetSelfAlt, DumpEventHandlers, GetEventHandlers, CallWhilePerSeconds, CallAfterFrames, GetSoldItemInvRef.
 
 - Enhance commands
   - Add MaxAngle filter arg to GetRefs__ functions.
