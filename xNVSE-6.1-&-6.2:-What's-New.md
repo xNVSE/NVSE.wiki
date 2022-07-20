@@ -296,3 +296,41 @@ Hopefully these new features will be of good use. Any bug reports can be issued 
   - Fix issue with ar_Erase
   - Fix issues with event handling system
   - Fix possible crashes in JIP script runner scripts and lambdas
+
+
+### 6.2.8 Changelog
+
+- Add commands 
+  - DispatchEventAlt, SetEventHandlerAlt, GetSelfAlt, DumpEventHandlers, GetEventHandlers, CallWhilePerSeconds, GetSoldItemInvRef.
+
+- Enhance commands
+  - Add MaxAngle filter arg to GetRefs__ functions.
+  - Added DontRunInMenuMode / DontRunInGameMode flags for CallWhile / CallWhen
+  - Remove the limit on the event name length for Set/RemoveEventHandler functions.
+
+- Bug fixes
+  - Fix SetActorBaseFlagsLow - was using the baseForm's flags instead of the actor's flags.
+  - Fix GetNthQuestObjective and GetCurrentObjective (credits to c6)
+  - Fixed TestExpr not returning 0 (false) if an NVSE error occured in one of its nested child expressions.
+  - Fixed ProcessEventHandler not restoring the removed ":" character from the eventName string if the event isn't an LN event.
+  - Fixed an issue with SetEventHandler + LN events (introduced in last version) - the event filters were being type-validated before determining if the event was an LN event (LN events don't have types to check).
+  - Fixed OnSell event - it should now actually run.
+
+- PluginAPI
+  - Fixed, clarified and added functions for event handler NVSE plugin exports.
+  - Expose ReportError for PluginExpressionEvaluator.
+
+- For NVSE plugin devs
+  - Allow multiple unit test files
+  - Fix max script size compilation limit at runtime. Credits to Korma. However, nothing except developer tools use this at the moment, and JIP's Script Runner was already limited by a fixed-size character buffer.
+
+- nvse_config.ini
+  - nvse_config.ini now ships with all relevant settings, along with descriptions.
+  - Add bAlwaysPrintScriptCompilationError in [Release]. Off by default.
+Only affects in-game script compilation error messages, i.e using JIP's Script Runner or other.
+(By default, it only printed the errors if console was already open)
+
+
+
+
+
