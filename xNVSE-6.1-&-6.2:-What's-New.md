@@ -331,6 +331,28 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 (By default, it only printed the errors if console was already open)
 
 
+### 6.2.9 Changelog
+
+- Enhance commands
+  - SetEventHandler(Alt) & RemoveEventHandler: added a way to define handlers with a specific priority, so they can run before/after other handlers: added a "priority"::SomeInt arg. More information [here](https://geckwiki.com/index.php?title=Event_Handler_Priority_System).
+  - NumToHex: Added alias IntToHex, added AddPrefix optional arg.
+  - ToNumber now has a third arg, bReportError. If toggled, it will report an error if converting the string to a number was unsuccessful. The error can be caught using TestExpr.
+  - RunScript now returns a boolean value instead of always printing if the script returned true or false.
+
+- Add commands 
+  - IntToBin, ValidateRegex, IsEventHandlerFirst, IsEventHandlerLast, GetHigherPriorityEventHandlers, GetLowerPriorityEventHandlers
+
+- Bug fixes
+  - SetEventHandlerAlt can no longer be used with LN events, to prevent confusion. LN events are purely owned by LN, so arrays can't really be used, and the flush-on-load wouldn't happen.
+  - Fix flushing script callbacks (Call__ functions) right after the "NewGame" event finishes running.
+  - Fix not pushing event name for new event calling system, fixing GetCurrentEventName for newer events.
+
+- PluginAPI
+  - Add ReportErrorIfNoResultGiven event flag; if off (default) and a handler does not return a result, will pass an array element with the Invalid type.
+  - Allow HasScriptCommand to detect script blocks (thanks, yvile!).
+  - Add SetNativeHandlerFunctionValue
+  - Add Ptr-type event params
+  - Add Set/RemoveNativeEventHandlerWithPriority
 
 
 
