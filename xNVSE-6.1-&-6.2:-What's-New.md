@@ -354,5 +354,9 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Add Ptr-type event params
   - Add Set/RemoveNativeEventHandlerWithPriority
 
+- nvse_config.ini
+  - Document `bAlwaysPrintScriptCompilationError` option.
+
+
 
 
