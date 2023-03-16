@@ -380,4 +380,4 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Fixed the plugin logging interface, which required an API change. Don't think any plugin was using this yet though.
 
 - nvse_config.ini
-  - Document 'sPluginLogPath' string option in the LOGGING section.
+  - Document `sPluginLogPath` string option in the LOGGING section.
