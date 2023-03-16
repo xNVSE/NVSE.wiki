@@ -374,7 +374,7 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Fixed quest script variables declared using One-Line Multiple Variable Declarations not being accessible for other scripts.
   - Fixed type lookup for quest script variables not ignoring commented-out variables.
   - Fixed runtime compilation error for certain scripts with lambdas in them, caused by preprocessor being turned on at runtime now.
-  - Fixed GECK sometimes not recognizing variable types for variables declared inside UDF paramaters.
+  - Fixed GECK sometimes not recognizing variable types for variables declared inside UDF parameters.
 
 - PluginAPI
   - Fixed the plugin logging interface, which required an API change. Don't think any plugin was using this yet though.
