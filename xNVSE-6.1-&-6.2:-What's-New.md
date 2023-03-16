@@ -358,5 +358,26 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Document `bAlwaysPrintScriptCompilationError` option.
 
 
+### 6.3.0 Changelog
 
+- Enhance commands
+  - Added a DontRunWhilePaused flag/option for all condition "Call" functions.
 
+- Add commands 
+  - IsInventoryRef, HasAmmoEquipped, GetEquippedWeaponCanUseAmmo, IsEquippedAmmoInList, GetEquippedWeaponUsesAmmoList, DebugPrintVar
+
+- Bug fixes
+  - Fix let macro not supporting array assignment
+  - Fix UDFs not allowing short/long param types.
+  - Fix let macro not supporting short/long var declarations. REQUIRES RECOMPILE; scripts that were using this had the macro evaluate wrongly, which is baked into the script.
+  - Fix preprocessor not being used in runtime CompileScript, plus fix crash there when trying to use the multiple-variable-declarations-on-one-line macro.
+  - Fixed quest script variables declared using One-Line Multiple Variable Declarations not being accessible for other scripts.
+  - Fixed type lookup for quest script variables not ignoring commented-out variables.
+  - Fixed runtime compilation error for certain scripts with lambdas in them, caused by preprocessor being turned on at runtime now.
+  - Fixed GECK sometimes not recognizing variable types for variables declared inside UDF paramaters.
+
+- PluginAPI
+  - Fixed the plugin logging interface, which required an API change. Don't think any plugin was using this yet though.
+
+- nvse_config.ini
+  - Document 'sPluginLogPath' string option in the LOGGING section.
