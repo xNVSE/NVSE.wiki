@@ -381,3 +381,24 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 - nvse_config.ini
   - Document `sPluginLogPath` string option in the LOGGING section.
+
+
+### 6.3.1 Changelog
+
+- Enhance commands
+  - Add "useSingleDelimiterString" arg to sv_Split
+
+- Add commands 
+  - GetHeadingAngleX, GetWeaponCanUseAmmo, SetAmmoConsumedPercent
+
+- Bug fixes
+  - Fixed compilation bugs w/ parentheses in strings
+  - Fixed ForEach loops breaking early when looping over 1-element formlists (resulting in nothing happening)
+  - Fixed runtime script issues with functions returning ambiguously-typed values
+  - Use new StrHash function from Jazzisparis to fix rare cases of string hash collision.
+  - Fixed flags that got broken for CallFor, CallAfter, and CallAfterFrames
+  - Add locale support for string functions (credits to yvile)
+  - Fixed assigning a number to a ref var in eval contexts never working.
+
+- General enhancements
+  - Added a more detailed warning for trying to use unpatched EGS version (ty Wall).
