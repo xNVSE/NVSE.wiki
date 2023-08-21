@@ -403,3 +403,14 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 - General enhancements
   - Added a more detailed warning for trying to use unpatched EGS version (ty Wall).
+
+### 6.3.2 Changelog
+
+- Add commands 
+  - DisablePlayerControlsAlt / DisablePlayerControlsAltEx
+  - EnablePlayerControlsAlt / EnablePlayerControlsAltEx
+  - GetPlayerControlsDisabledAlt / GetPlayerControlsDisabledAltEx
+
+- Bug fixes
+  - Reverted fix "Fixed assigning a number to a ref var in eval contexts never working". Caused more trouble than it was worth.
+  - Fix PickOneOf's return type
