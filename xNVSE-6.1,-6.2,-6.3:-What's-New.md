@@ -426,7 +426,9 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 - Bug fixes
   - Fixed disabling attacking with DisableControlsAltEx also disabling NPC attacks
-  - Fixed sv_Split's new arg, JoinDelimiters, which previously garbage strings sometimes.
+  - Fixed sv_Split's new arg, JoinDelimiters, which previously garbage strings sometimes
+  - Fixed CallAfterFrames callbacks not being cleared on load
+  - Fixed EGS check repeatedly telling to install the Epic Games Patcher even if the patcher was already installed.
 
 - General enhancements
   - RegisterCommand - will print both the command name and its alias (if any) (Jazziparis)
