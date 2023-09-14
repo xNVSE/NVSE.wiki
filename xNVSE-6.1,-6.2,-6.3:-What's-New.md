@@ -414,3 +414,19 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - Bug fixes
   - Reverted fix "Fixed assigning a number to a ref var in eval contexts never working". Caused more trouble than it was worth.
   - Fix PickOneOf's return type
+
+### 6.3.3 Changelog
+
+- Add commands 
+  - CopyIRAlt, CompileScript
+
+- Enhance commands
+  - DecompileScript - can now decompile result scripts for any applicable form type (Jazzisparis)
+  - Add aliases for DisableControlsAlt(Ex)
+
+- Bug fixes
+  - Fixed disabling attacking with DisableControlsAltEx also disabling NPC attacks
+  - Fixed sv_Split's new arg, JoinDelimiters, which previously garbage strings sometimes.
+
+- General enhancements
+  - RegisterCommand - will print both the command name and its alias (if any) (Jazziparis)
