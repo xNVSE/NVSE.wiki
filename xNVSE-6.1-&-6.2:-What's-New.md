@@ -1,0 +1,1 @@
+See the renamed page (includes 6.3 changes): https://github.com/xNVSE/NVSE/wiki/xNVSE-6.1,-6.2,-6.3:-What's-New
