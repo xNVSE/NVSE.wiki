@@ -432,3 +432,15 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 - General enhancements
   - RegisterCommand - will print both the command name and its alias (if any) (Jazziparis)
+
+### 6.3.4 Changelog
+
+- Enhance commands       
+  - Demorome: GetRefs-style functions have a new optional filter arg to filter by baseForm.
+  - Demorome: All scripts in "nvse/user_defined_functions" folder are now precompiled at startup; this means CompileScript will just return an already compiled script, reducing lag if it would've otherwise been compiling in a busy segment.
+
+- Bug Fixes
+  - Kormakur: fixed memory leak when calling lambdas with variables inside of console/scriptrunner.
+  - Potentially fixed refIDs for 0xFF lambdas and CompileScript scripts from rarely getting changed to point to some other form when loading (credits to lStewieAl).
+  - Demorome: fixed CompileScript caring about lower/upper case and "\" vs "/" in filepaths for caching.
+  - Jazzisparis: ScriptAnalyzer::Decompile - Fixed local vars definitions missing in result/partial scripts; Fixed invalid opcode not being shown.
