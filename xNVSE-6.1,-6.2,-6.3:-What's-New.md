@@ -444,3 +444,14 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Potentially fixed refIDs for 0xFF lambdas and CompileScript scripts from rarely getting changed to point to some other form when loading (credits to lStewieAl).
   - Demorome: fixed CompileScript caring about lower/upper case and "\" vs "/" in filepaths for caching.
   - Jazzisparis: ScriptAnalyzer::Decompile - Fixed local vars definitions missing in result/partial scripts; Fixed invalid opcode not being shown.
+
+### 6.3.5 Changelog
+
+- Enhance commands       
+  - Demorome: Added flags to prevent sleeping, waiting, or fast-travelling to DisablePlayerControlsAltEx.
+
+- Bug Fixes
+  - Demorome: Fixed ar_FindWhere not working if the return value is an array.
+  - Demorome: Fixed UDF text files in "user_defined_functions" folder never getting cached with CompileScript if installed via MO2
+  - lStewieAl: Fixed missing actor and baseProcess checks in HasAmmoEquipped
+  - Kormakur: Fix rare UB in ExpressionEvaluator::Evaluate when script line fails
