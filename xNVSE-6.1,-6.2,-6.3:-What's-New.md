@@ -472,7 +472,6 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
       - File heap increased to 72MB from 64
   - Demoreme: Added kMessage_ScriptPrecompile for plugin developers to hijack the script compilation process
   - Added unary bitwise not operator (~)
-  - 
 
 - Bug Fixes
   - Demorome: Delay OnSell hook to avoid NVAC conflict
