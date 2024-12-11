@@ -457,6 +457,12 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Kormakur: Fix rare UB in ExpressionEvaluator::Evaluate when script line fails
 
 ### 6.3.6 Changelog
+- Add commands 
+  - GetDoorSound, Ar_GetNth
+
+- Add events
+  - OnApplyIMOD, OnRemoveIMOD, OnLockBroken, OnLockpickSuccess, OnLockpickBroken, OnUnlock, OnTerminalHacked, OnTerminalHackFailed, OnRepair, OnEnable, OnDisable
+
 - Enhance commands       
   - Kormakur: Fixed a use after free issue in vanilla ResetQuest command
 
@@ -465,6 +471,8 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
       - Default heap sized increased to 500MB from 400
       - File heap increased to 72MB from 64
   - Demoreme: Added kMessage_ScriptPrecompile for plugin developers to hijack the script compilation process
+  - Added unary bitwise not operator (~)
+  - 
 
 - Bug Fixes
   - Demorome: Delay OnSell hook to avoid NVAC conflict
