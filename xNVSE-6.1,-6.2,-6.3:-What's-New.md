@@ -470,7 +470,7 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - WallSoGB: Plugin preloading + increased max heap sizes
       - Default heap sized increased to 500MB from 400
       - File heap increased to 72MB from 64
-  - Demoreme: Added kMessage_ScriptPrecompile for plugin developers to hijack the script compilation process
+  - Demorome: Added kMessage_ScriptPrecompile for plugin developers to hijack the script compilation process
   - Added unary bitwise not operator (~)
 
 - Bug Fixes
@@ -479,6 +479,6 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Confused: Added VERY EXPERIMENTAL new script compiler, which will be temporarily unsupported
   - Confused: Cleaned up various hooks / improved consistency between runtime compilation and GECK compilation
   - Confused: Fix / cleaned up decompiler output for scripts that utilize lambdas
-  - Demoreme: Fixed eval assignment operators not flooring integers
-  - Demoreme: Fixed some runtime compilation error messages
+  - Demorome: Fixed eval assignment operators not flooring integers
+  - Demorome: Fixed some runtime compilation error messages
   - Confused: Fixed parsing inconsistency with NVSE expression parser commands
