@@ -482,3 +482,8 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - Demorome: Fixed eval assignment operators not flooring integers
   - Demorome: Fixed some runtime compilation error messages
   - Confused: Fixed parsing inconsistency with NVSE expression parser commands
+
+### 6.3.7 Changelog
+
+- Bug Fixes
+  - Confused: Fixed crashes related to OnUnlock events. They are temporarily disabled pending some cleanup.
