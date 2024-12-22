@@ -488,8 +488,12 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - Bug Fixes
   - Confused: Fixed crashes related to OnUnlock events. They are temporarily disabled pending some cleanup.
 
-
 ### 6.3.8 Changelog
 
 - Bug Fixes
   - Confused: Fix some macros not parsing correctly when spaces were ommitted. Ex: `int i=10`
+
+### 6.3.9 Changelog
+
+- Bug Fixes
+  - Confused/Kormakur: Fix a crash related to quest event list use-after-free
