@@ -497,3 +497,10 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 - Bug Fixes
   - Confused/Kormakur: Fix a crash related to quest event list use-after-free
+
+
+### 6.3.10 Changelog
+
+- Bug Fixes
+  - Confused: Fix SRM command resolution
+  - Confused: Add experimental FireChallenge command
