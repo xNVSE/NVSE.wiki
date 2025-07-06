@@ -513,6 +513,6 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 - Bug Fixes
   - Confused: Fix crash with ParseNextLine
-  - Confused: Fix GetPluginVersion command
+  - Confused: Fix PluginVersion command
   - Confused: Add some missing inventory reference map locks
   - Confused: Fix greater than / less than operator not using DBL_EPSILON
