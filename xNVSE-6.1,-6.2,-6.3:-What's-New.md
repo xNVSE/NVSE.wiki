@@ -517,3 +517,7 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 - PluginAPI
   - Korma/WallSOGB: Add FormExtraData to plugin API
+
+### 6.4.1 Changelog
+
+- Compile with older compiler version as last release was getting false positives from anti-viruses
