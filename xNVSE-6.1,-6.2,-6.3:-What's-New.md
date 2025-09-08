@@ -521,3 +521,9 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 ### 6.4.1 Changelog
 
 - Compile with older compiler version as last release was getting false positives from anti-viruses
+
+### 6.4.2 Changelog
+- PluginAPI
+  - WallSoGB: Fix double decrement ref count bug in FormExtraData
+- WallSogB: Fix NiGlobalStringTable::GetLength
+- Pistol-Payback: Fix IsRefInList condition function
