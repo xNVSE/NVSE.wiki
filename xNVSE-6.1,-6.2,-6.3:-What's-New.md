@@ -527,3 +527,12 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
   - WallSoGB: Fix double decrement ref count bug in FormExtraData
 - WallSogB: Fix NiGlobalStringTable::GetLength
 - Pistol-Payback: Fix IsRefInList condition function
+
+### 6.4.3 Changelog
+- Kormakur & WallSoGB: Selectively apply locale tolower fix after Script Runner to fix performance
+- Kormakur: Update MSVC toolset to v145
+- Kormakur: Fix lambdas in loops not working
+- rootBrz: Make sv_find and sv_count use game_tolower instead of tolower
+- WallSogb: Use correct memory context during init
+- WallSogb: Add GetPluginInfoByDLLName function
+- WallSogb: Use dynamic linking
