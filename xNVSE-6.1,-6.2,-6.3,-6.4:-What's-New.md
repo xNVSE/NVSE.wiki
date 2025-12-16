@@ -536,3 +536,8 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - WallSogb: Use correct memory context during init
 - WallSogb: Add GetPluginInfoByDLLName function
 - WallSogb: Use dynamic linking
+
+### 6.4.4 Changelog
+- Kormakur: Add script runner compilation caching to improve load times even more
+- Kormakur: Optimize script compilation performance
+- WallSoGB: Fix OnEquip script event firing twice
