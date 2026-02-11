@@ -544,6 +544,6 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 
 ### 6.4.5 Changelog
 - Cnf13       : Fix various issues with the new script compiler. Thanks a lot to darthisagoodperson, Scarlet Ardere, and dlpnd on discord for helping test and find edge cases
-- Stentorious : [Add GetDisabledKeys function](https://github.com/xNVSE/NVSE/commit/3f2bde2be0ecb809e8109b69d78921fcb73df7eb)
-- WallSogb    : [Load nvse_steam_loader on all EXE types](https://github.com/xNVSE/NVSE/commit/7f46af8e51c6149cb091bb089e2cb487f11f17a8)
-- WallSogb    : [Fix NVSE listener registration in NVSEPlugin_Query](https://github.com/xNVSE/NVSE/commit/994a09b776982d8728feffda9985bb578bd42ae1)
+- Stentorious : Add GetDisabledKeys/ReloadPluginConfig script functions
+- WallSogb    : Load nvse_steam_loader on all EXE types
+- WallSogb    : Fix NVSE listener registration in NVSEPlugin_Query
