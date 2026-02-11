@@ -541,3 +541,6 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - Kormakur: Add script runner compilation caching to improve load times even more
 - Kormakur: Optimize script compilation performance
 - WallSoGB: Fix OnEquip script event firing twice
+
+### 6.4.5 Changelog
+- Cnf13: Fix various issues with the new script compiler. Thanks a lot to darthisagoodperson, Scarlet Ardere, and dlpnd on discord for helping test and find edge cases
