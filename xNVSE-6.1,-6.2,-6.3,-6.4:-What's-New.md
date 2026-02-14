@@ -543,7 +543,10 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - WallSoGB: Fix OnEquip script event firing twice
 
 ### 6.4.5 Changelog
-- Cnf13       : Fix various issues with the new script compiler. Thanks a lot to darthisagoodperson, Scarlet Ardere, and dlpnd on discord for helping test and find edge cases
-- Stentorious : Add GetDisabledKeys/ReloadPluginConfig script functions
-- WallSogb    : Load nvse_steam_loader on all EXE types
-- WallSogb    : Fix NVSE listener registration in NVSEPlugin_Query
+- Confused    : Fix various issues with the new script compiler. Thanks a lot to darthisagoodperson, Scarlet Ardere, and dlpnd on discord for helping test and find edge cases
+- IntoTheRough: Add ReloadPluginConfig and matching NVSE plugin event
+- Stentorious : Add GetDisabledKeys
+- WallSogb    : Fixed NVSE plugins being able to load in the wrong order, leading to issues
+- WallSogb    : Fixed NVSE plugin preload not working for users who use nvse_loaded instead of patched EXEs
+- rootBrz     : Improved safety in reference sanity checks
+- WallSogb    : Fixed kMessage_PostQueryPlugins event being unobtainable
