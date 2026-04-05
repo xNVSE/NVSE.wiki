@@ -550,3 +550,13 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - WallSogb    : Fixed NVSE plugin preload not working for users who use nvse_loaded instead of patched EXEs
 - rootBrz     : Improved safety in reference sanity checks
 - WallSogb    : Fixed kMessage_PostQueryPlugins event being unobtainable
+
+### 6.4.6 Changelog
+- Stentorious : Add GetPressedKeys, GetStringVariable, SetStringVariable
+- Confused    : [New Compiler] Produce an error / fail compilation if two variables share the same name within the same scope
+- Confused    : [New Compiler] Fix type checker error with Ar_Cat not allowing the second argument to be an array literal + remove some commented out blocks
+- Confused    : [New Compiler] Implement direct jumps for control flow operations (loops, if statements), improving runtime performance
+- Confused    : [New Compiler] Remove 'interior' flag requirement for functions taking a cell param
+- Confused    : Script Data Cache - Invalidate cache on NVSE version number change + Invalidate cache for a script if it is unable to resolve a reference (due to numeric form id change)
+- WallSogb    : Add controller support for SetControl/GetControl
+- WallSogb    : Fix DumpCommandWikiDoc and allow it to work for all commands
