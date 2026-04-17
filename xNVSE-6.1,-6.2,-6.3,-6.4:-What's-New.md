@@ -560,3 +560,7 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - Confused    : Script Data Cache - Invalidate cache on NVSE version number change + Invalidate cache for a script if it is unable to resolve a reference (due to numeric form id change)
 - WallSogb    : Add controller support for SetControl/GetControl
 - WallSogb    : Fix DumpCommandWikiDoc and allow it to work for all commands
+
+### 6.4.7 Changelog
+- Wallsogb    : Fix GetControl return values
+- AVeryUncreativeUsername : Update credits / README.md
