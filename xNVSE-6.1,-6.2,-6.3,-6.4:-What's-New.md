@@ -564,3 +564,9 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 ### 6.4.7 Changelog
 - Wallsogb    : Fix GetControl return values
 - AVeryUncreativeUsername : Update credits / README.md
+
+### 6.4.8 Changelog
+- WallSoGB    : Add various form/3D load events - OnCellAttach, OnCellDetatch, OnCellRefsLoaded, OnRefSet3D, OnRefUnset3D, OnRefAttach
+- Stentorious : Fix ar_Cat discarding last entry of map/stringmap
+- Stentorious : Add GetUIFloatInherited,
+- Stentorious : Add V3NormalizeEx, V3CrossproductEx, QFromEulerEx, QFromAxisAngleEx, QNormalizeEx, QMultQuatQuatEx, QMultQuatVector3Ex, QInterpolateEx, QToEulerEx
