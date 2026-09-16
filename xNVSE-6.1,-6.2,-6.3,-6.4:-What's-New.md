@@ -570,3 +570,29 @@ Only affects in-game script compilation error messages, i.e using JIP's Script R
 - Stentorious : Fix ar_Cat discarding last entry of map/stringmap
 - Stentorious : Add GetUIFloatInherited,
 - Stentorious : Add V3NormalizeEx, V3CrossproductEx, QFromEulerEx, QFromAxisAngleEx, QNormalizeEx, QMultQuatQuatEx, QMultQuatVector3Ex, QInterpolateEx, QToEulerEx
+
+### 6.4.9 Changelog
+
+- **Add commands**
+  - **WallSoGB** : Add `ListGetSaveBakedObjectCount` (returns the number of save-baked items added to a form list at runtime).
+  - **WallSoGB** : Add `GetNumLevSaveBakedItems` / `LListGetSaveBakedCount` (returns the number of save-baked items added to a leveled list at runtime).
+
+- **Enhance commands**
+  - **Stentorious** : Add optional `bExcludeMenuRoot` argument to `GetUIFloatInherited`.
+  - **Stentorious** : Reduce gimbal lock snapping in `QToEulerEx` while preserving legacy behavior for `QToEuler`.
+
+- **Bug Fixes**
+  - **WallSoGB** : Fix `SetWeaponReloadAnim` not updating the weapon's looping reload flag (`isLoopingReload`).
+  - **WallSoGB** : Fix `IsControlPressed` ignoring the `flags` parameter.
+  - **WallSoGB** : Add bounds checks (1–3) to weapon mod getters (`GetWeaponItemModEffect`, `GetWeaponItemModValue1`, `GetWeaponItemModValue2`) to prevent out-of-bounds reads.
+  - **c6** : Fix scripts with empty text not getting recompiled (ensures original compiler handles partial script cleanups).
+  - **WallSoGB** : Fix serialization log messages printing invalid memory instead of plugin names.
+  - **WallSoGB** : Remove dead `TESSaveLoadGame` Oblivion leftovers (`SaveCreatedObjects` / `LoadCreatedObject`).
+
+- **PluginAPI**
+  - **WallSoGB** : Major rework of `FormExtraData` interface:
+    - Added API versioning, forward compatibility, and `OnRemoval` callback events.
+    - Enabled `FormExtraData` support in the GECK editor.
+    - Added reference tracking in the garbage collector and protected destructors against cross-DLL allocator mismatches.
+    - Retained legacy interface support for older plugins.
+  - **WallSoGB** : Update `nvse_plugin_example` project configuration and build settings.
